@@ -1,1 +1,1 @@
-![](![IMG_4067](https://user-images.githubusercontent.com/59430256/81706045-0d621080-9470-11ea-90e9-9dffb0965363.JPG))
+![](https://pintarweb.net/IMG_4067.JPG)
